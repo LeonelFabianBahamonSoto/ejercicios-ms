@@ -7,7 +7,7 @@ spring:
 
 gemini:
     api:
-        key: AQ.Ab8RN6LG7yT8VbitlkMz7Bgd3kvWX8EPNggTg4Qtkn_td06sqg
+        key: mi_key
         url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent
 
 # spring:
